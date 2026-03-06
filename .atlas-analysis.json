@@ -1,0 +1,127 @@
+{
+  "projectType": "data-platform",
+  "projectName": "OCPortal",
+  "projectDescription": "Open Contracting data platform for importing, storing, and visualizing public procurement data in OCDS format with analytics and corruption risk indicators.",
+  "theme": "sequoia",
+  "primaryColor": "#2563EB",
+  "lightColor": "#3B82F6",
+  "darkColor": "#1E40AF",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/modules",
+              "architecture/data-model"
+            ]
+          },
+          {
+            "group": "User Guides",
+            "pages": [
+              "guides/data-import",
+              "guides/admin-interface",
+              "guides/public-portal",
+              "guides/dashboards"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/setup",
+              "development/building",
+              "development/debugging",
+              "development/contributing"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/configuration",
+              "deployment/database-setup"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "OCDS API",
+            "pages": [
+              "api/ocds/releases",
+              "api/ocds/packages",
+              "api/ocds/export"
+            ]
+          },
+          {
+            "group": "Analytics Endpoints",
+            "pages": [
+              "api/analytics/statistics",
+              "api/analytics/corruption-risk",
+              "api/analytics/visualizations"
+            ]
+          },
+          {
+            "group": "Data Management",
+            "pages": [
+              "api/data/import",
+              "api/data/filters",
+              "api/data/search"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "OCDS 1.0 compliant data storage in MongoDB",
+    "Excel-based procurement data import system",
+    "Interactive dashboards with Plotly and Leaflet maps",
+    "Corruption risk analysis and flagging",
+    "Multi-module Spring Boot architecture",
+    "Apache Wicket admin interface for data management",
+    "React-based public portal with analytics",
+    "RESTful API for data access and export",
+    "PostgreSQL + MongoDB hybrid persistence",
+    "Docker containerized deployment"
+  ],
+  "publicApiSurface": [
+    "GET /api/ocds/release/budgetProjectId/{projectId}",
+    "GET /api/ocds/release/ocid/{ocid}",
+    "GET /api/ocds/package/budgetProjectId/{projectId}",
+    "GET /api/averageNumberOfTenderers",
+    "GET /api/averageTenderAndAwardPeriods",
+    "GET /api/costEffectiveness",
+    "GET /api/corruptionRiskDashboardIndicators",
+    "GET /api/fundingByLocation",
+    "GET /api/frequentTenderers",
+    "GET /api/topTenLargestTenders",
+    "GET /api/topTenLargestSuppliers",
+    "GET /api/tenderPriceByTypeYear",
+    "GET /api/contractStats",
+    "GET /api/budgetStats",
+    "POST /api/ocds/export",
+    "GET /api/projectStatistics",
+    "GET /api/percentageAmountAwarded"
+  ]
+}
